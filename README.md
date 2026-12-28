@@ -9,7 +9,7 @@
   <img alt="PHP Version" src="https://img.shields.io/badge/PHP-8.3%2B-cf4d9b?labelColor=14141c">
   <img alt="Version" src="https://img.shields.io/packagist/v/atelier/field?label=Version&labelColor=14141c&color=cf4d9b">
   <img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/ateliersvg/field/CI.yml?branch=main&label=Tests&labelColor=14141c&color=cf4d9b">
-  <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-12-cf4d9b?labelColor=14141c">
+  <img alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-12%20%7C%2013-cf4d9b?labelColor=14141c">
   <img alt="PHPStan" src="https://img.shields.io/badge/PHPStan-max-cf4d9b?labelColor=14141c">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-cf4d9b?labelColor=14141c"></a>
 </p>

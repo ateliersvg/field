@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Archipelago field in PHP'
 title: Archipelago
 description: Islands drawn as the filled level sets of a height field, the way a map shades land above successive altitudes.
 order: 65

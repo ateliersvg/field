@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Dunes field in PHP'
 title: Dunes
 description: Ridges of sand read from a noise field, smooth on the rise and long in the hollow.
 order: 20

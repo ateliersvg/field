@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Waves field in PHP'
 title: Waves
 description: Layered sine bands, each closed to the bottom of the frame, read as water seen from the shore.
 order: 10

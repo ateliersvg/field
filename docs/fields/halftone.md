@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Halftone field in PHP'
 title: Halftone
 description: A lattice of dots whose radius falls away from one point, the way a printed halftone renders a lit sphere.
 order: 50

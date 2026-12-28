@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Strata field in PHP'
 title: Strata
 description: A section through sedimentary rock, beds of unequal thickness dipping across the frame.
 order: 25

@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Moire field in PHP'
 title: Moire
 description: Two rulings crossing at a small angle, and the pattern that appears between them.
 order: 100

@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Blob field in PHP'
 title: Blob
 description: One closed curve with no straight edge and no obvious centre.
 order: 120

@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Foam field in PHP'
 title: Foam
 description: A bounded sequence of disc-packing attempts, with radii limited by neighbours and a focal gradient.
 order: 85

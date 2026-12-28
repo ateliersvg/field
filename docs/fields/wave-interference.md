@@ -1,4 +1,5 @@
 ---
+metaTitle: 'SVG Wave interference field in PHP'
 title: Wave interference
 description: Concentric rings spreading from several sources, the way rain marks still water.
 order: 110
